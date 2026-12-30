@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 # autogen.sh
 # Copyright (C) 2003, 2014, 2017, 2018, 2022 g10 Code GmbH
 #

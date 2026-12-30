@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # install - install a program, script, or datafile
 
 scriptversion=2006-12-25.00
